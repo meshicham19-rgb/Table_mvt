@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+  <!-- feuille + points d'enregistrement + autoporteur -->
+  <path android:fillColor="#F4F2EA" android:pathData="M28,36h52v36h-52z"/>
+  <path android:fillColor="#17120E" android:pathData="M35,64m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0M43,60m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0M51,56m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0M59,52m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+  <path android:fillColor="#C9962E" android:pathData="M70,47m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+  <path android:fillColor="#1B4FA0" android:pathData="M70,47m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+</vector>
